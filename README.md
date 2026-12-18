@@ -11,3 +11,6 @@
 <img src="https://training.linuxfoundation.org/wp-content/uploads/2026/11/LFD126-Course-Badge-300x300.png"alt="OpenSSF Cert"width="150"/></a>
 <a href="https://huggingface.co/spaces/agents-course/Unit4-Final-Certificate">
 <img src="https://raw.githubusercontent.com/mathieu900v/mathieu900v/refs/heads/main/HF.png"alt="HuggingFace Unit4 Cert"width="200"/></a>
+
+
+![Skills](https://skillicons.dev/icons?i=nix,debian,linux,docker,grafana,py,cpp,cs,dotnet,pytorch,firebase,gcp,git,nextjs,fastapi&perline=9)
